@@ -1,0 +1,20 @@
+# Keil 编译生成的目录
+Objects/
+Listings/
+DebugConfig/
+RTE/
+
+# Keil 自动生成的编译产物和用户界面缓存
+*.uvguix.*
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.axf
+*.hex
+*.dep
+*.lnp
+*.sct
+*.iex
+*.build_log.htm
