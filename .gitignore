@@ -18,3 +18,4 @@ RTE/
 *.sct
 *.iex
 *.build_log.htm
+build.log
